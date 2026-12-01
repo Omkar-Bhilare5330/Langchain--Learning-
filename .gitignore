@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+.venv/
+venv312/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local Qdrant storage (if using local persistence)
+qdrant_storage/

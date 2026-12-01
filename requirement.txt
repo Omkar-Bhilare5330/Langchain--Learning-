@@ -1,0 +1,40 @@
+# Core LangChain Framework
+langchain
+langchain-core
+langchain-community
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini / PaLM Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment Variable Management
+python-dotenv
+
+# Additional Utilities
+pydantic
+tiktoken
+
+# Groq Integration
+langchain-groq
+
+# Embedding Model
+langchain-google-genai
+
+# Vector Database
+langchain-chroma
+chromadb
+
+# PDF Document Loading
+pypdf
